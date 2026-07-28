@@ -1,0 +1,4 @@
+file(GLOB_RECURSE LOGGER_FILES "${CMAKE_CURRENT_SOURCE_DIR}/*.cpp")
+
+
+add_library(logger STATIC ${LOGGER_FILES})
